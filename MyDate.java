@@ -2,40 +2,43 @@
      //     mm, and yy. Implement default and parameterized constructors. Display 
        //   the date in dd-mm-yy format using this keyword. slip no 9
 
-       class MyDate
-{
+class MyDate{
+
     int dd, mm, yy;
 
-    MyDate()
-    {
-        this.dd = 17;
-        this.mm = 10;
-        this.yy = 2026;
-    }
+MyDate(){
 
-    MyDate(int dd, int mm, int yy)
-    {
-        this.dd = dd;
-        this.mm = mm;
-        this.yy = yy;
-    }
+    this.dd = 17;
+    this.mm = 10;
+    this.yy = 2026;
+ }
 
-    void display()
-    {
-        System.out.println(dd + "-" + mm + "-" + yy);
-    }
+MyDate(int dd, int mm, int yy){
 
-    public static void main(String[] args)
-    {
-        MyDate d1 = new MyDate();
-        MyDate d2 = new MyDate(15, 8, 2025);
+    this.dd = dd;
+    this.mm = mm;
+    this.yy = yy;
+}
 
-        System.out.println("Default Date:");
+void display(){
+        
+System.out.println(dd + "-" + mm + "-" + yy);
+    
+}
+
+public static void main(String[] args){
+        
+MyDate d1 = new MyDate();
+MyDate d2 = new MyDate(15, 8, 2025);
+
+System.out.println("Default Date:");
         d1.display();
 
-        System.out.println("Parameterized Date:");
-        d2.display();
-    }
+System.out.println("Parameterized Date:");
+
+d2.display();
+
+}
 } 
     
 
