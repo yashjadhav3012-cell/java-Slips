@@ -3,6 +3,7 @@
   //      mobile number and student name. Display the details of students using  
    //       enumeration interface. 
 //
+
 import java.util.*;
 
 public class StudentHash {
@@ -23,6 +24,7 @@ public class StudentHash {
             String mobile = e.nextElement();
             System.out.println("Mobile Number: " + mobile);
             System.out.println("Student Name: " + ht.get(mobile));
-        }
-    }
+
+}
+}
 }
